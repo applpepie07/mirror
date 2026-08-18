@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>MIRROR — See The World Differently</title>
+    <link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#161616">
+
+<meta
+    name="mobile-web-app-capable"
+    content="yes"
+>
+
+<meta
+    name="apple-mobile-web-app-capable"
+    content="yes"
+>
+
+<meta
+    name="apple-mobile-web-app-status-bar-style"
+    content="black"
+>
+
+<meta
+    name="apple-mobile-web-app-title"
+    content="MIRROR"
+>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        <span>◉</span>
+        MIRROR
+    </div>
+
+
+    <div class="nav-links">
+
+        <a href="#how">
+            How it works
+        </a>
+
+        <a href="#experience">
+            Experience
+        </a>
+
+        <a href="#scan">
+            Scan
+        </a>
+
+    </div>
+
+
+    <button
+        class="nav-button"
+        onclick="goToExperience()"
+    >
+
+        Try MIRROR
+
+    </button>
+
+</nav>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero">
+
+
+    <div class="hero-content">
+
+
+        <div class="tag">
+
+            ✦ Technology with empathy
+
+        </div>
+
+
+        <h1>
+
+            See the world
+            <span>differently.</span>
+
+        </h1>
+
+
+        <p>
+
+            MIRROR helps you experience everyday environments
+            from another person's perspective — revealing
+            accessibility barriers and showing how small changes
+            can make a big difference.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+
+            <button
+                class="primary-button"
+                onclick="goToExperience()"
+            >
+
+                Enter MIRROR →
+
+            </button>
+
+
+            <button
+                class="secondary-button"
+                onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})"
+            >
+
+                How it works
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="hero-visual">
+
+
+        <div class="hero-card">
+
+
+            <div class="hero-circle"></div>
+
+
+            <div class="hero-person">
+
+                👤
+
+            </div>
+
+
+            <div class="hero-card-text">
+
+                <small>
+                    CHANGE YOUR PERSPECTIVE
+                </small>
+
+
+                <h3>
+
+                    What if<br>
+                    you saw<br>
+                    differently?
+
+                </h3>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     HOW IT WORKS
+===================================================== -->
+
+<section
+    class="how"
+    id="how"
+>
+
+
+    <div class="section-title">
+
+        <span>
+            HOW IT WORKS
+        </span>
+
+
+        <h2>
+
+            Empathy,<br>
+            made interactive.
+
+        </h2>
+
+    </div>
+
+
+
+    <div class="steps">
+
+
+        <div class="step">
+
+            <div class="step-number">
+                01
+            </div>
+
+
+            <div class="step-icon">
+                👤
+            </div>
+
+
+            <h3>
+                Choose a perspective
+            </h3>
+
+
+            <p>
+
+                Experience an environment from
+                another person's point of view.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="step">
+
+            <div class="step-number">
+                02
+            </div>
+
+
+            <div class="step-icon">
+                🌍
+            </div>
+
+
+            <h3>
+                Explore the environment
+            </h3>
+
+
+            <p>
+
+                Discover barriers that might
+                otherwise remain invisible.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="step">
+
+            <div class="step-number">
+                03
+            </div>
+
+
+            <div class="step-icon">
+                💡
+            </div>
+
+
+            <h3>
+                Fix what you find
+            </h3>
+
+
+            <p>
+
+                Make changes and immediately
+                see their impact.
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     EXPERIENCE
+===================================================== -->
+
+<section
+    class="experience"
+    id="experience"
+>
+
+
+    <div class="experience-header">
+
+        <span>
+            THE MIRROR SIMULATOR
+        </span>
+
+
+        <h2>
+            Step into another day.
+        </h2>
+
+
+        <p>
+
+            Choose who you're experiencing the world as,
+            then choose where they are.
+
+        </p>
+
+    </div>
+
+
+
+<!-- =====================================================
+     PERSPECTIVE
+===================================================== -->
+
+    <div class="selection-block">
+
+
+        <h3>
+            01 — Choose a perspective
+        </h3>
+
+
+        <div class="perspective-grid">
+
+
+            <button
+                class="perspective-card"
+                onclick="choosePerspective('wheelchair', this)"
+            >
+
+                <div class="perspective-icon">
+                    ♿
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        Wheelchair user
+                    </strong>
+
+
+                    <span>
+                        Mobility
+                    </span>
+
+                </div>
+
+            </button>
+
+
+
+            <button
+                class="perspective-card"
+                onclick="choosePerspective('vision', this)"
+            >
+
+                <div class="perspective-icon">
+                    🦯
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        Blind / low vision
+                    </strong>
+
+
+                    <span>
+                        Visual accessibility
+                    </span>
+
+                </div>
+
+            </button>
+
+
+
+            <button
+                class="perspective-card"
+                onclick="choosePerspective('sensory', this)"
+            >
+
+                <div class="perspective-icon">
+                    🧠
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        Sensory sensitivity
+                    </strong>
+
+
+                    <span>
+                        Sensory environment
+                    </span>
+
+                </div>
+
+            </button>
+
+
+
+            <button
+                class="perspective-card"
+                onclick="choosePerspective('hearing', this)"
+            >
+
+                <div class="perspective-icon">
+                    👂
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        Deaf / hard of hearing
+                    </strong>
+
+
+                    <span>
+                        Communication
+                    </span>
+
+                </div>
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+<!-- =====================================================
+     ENVIRONMENT
+===================================================== -->
+
+    <div class="selection-block">
+
+
+        <h3>
+            02 — Choose an environment
+        </h3>
+
+
+        <div class="environment-grid">
+
+
+            <button
+                class="environment-card"
+                onclick="chooseEnvironment('school', this)"
+            >
+
+                <span>
+                    🏫
+                </span>
+
+
+                <strong>
+                    School
+                </strong>
+
+            </button>
+
+
+
+            <button
+                class="environment-card"
+                onclick="chooseEnvironment('mall', this)"
+            >
+
+                <span>
+                    🛍️
+                </span>
+
+
+                <strong>
+                    Shopping mall
+                </strong>
+
+            </button>
+
+
+
+            <button
+                class="environment-card"
+                onclick="chooseEnvironment('transport', this)"
+            >
+
+                <span>
+                    🚆
+                </span>
+
+
+                <strong>
+                    Public transport
+                </strong>
+
+            </button>
+
+
+
+            <button
+                class="environment-card"
+                onclick="chooseEnvironment('restaurant', this)"
+            >
+
+                <span>
+                    🍽️
+                </span>
+
+
+                <strong>
+                    Restaurant
+                </strong>
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <button
+        class="start-button"
+        onclick="beginSimulation()"
+    >
+
+        Start experience →
+
+    </button>
+
+
+
+<!-- =====================================================
+     SIMULATION
+===================================================== -->
+
+    <div
+        class="simulation"
+        id="simulation"
+    >
+
+
+        <div class="simulation-top">
+
+
+            <div>
+
+                <span>
+                    LIVE ENVIRONMENT
+                </span>
+
+
+                <h2 id="simulationTitle">
+                    Environment
+                </h2>
+
+            </div>
+
+
+
+            <div class="score">
+
+
+                <div
+                    class="score-number"
+                    id="score"
+                >
+                    0
+                </div>
+
+
+                <div>
+
+                    <small>
+                        ACCESSIBILITY
+                    </small>
+
+
+                    <div class="score-bar">
+
+                        <div id="scoreFill"></div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+<!-- =====================================================
+     ENVIRONMENT VISUAL
+===================================================== -->
+
+        <div
+            class="environment-scene"
+            id="environmentScene"
+        >
+
+
+            <div class="scene-label">
+                YOUR ENVIRONMENT
+            </div>
+
+
+            <div
+                class="scene-content"
+                id="sceneContent"
+            >
+
+            </div>
+
+
+        </div>
+
+
+
+<!-- =====================================================
+     BARRIERS
+===================================================== -->
+
+        <div class="barrier-section">
+
+
+            <div class="section-mini-title">
+                BARRIERS
+            </div>
+
+
+            <h2>
+                What makes this environment difficult?
+            </h2>
+
+
+            <div
+                class="barrier-grid"
+                id="barrierGrid"
+            >
+
+            </div>
+
+
+        </div>
+
+
+
+<!-- =====================================================
+     FIXES
+===================================================== -->
+
+        <div class="fixes-section">
+
+
+            <div class="fixes-header">
+
+
+                <div>
+
+                    <div class="section-mini-title">
+                        CHANGE THE ENVIRONMENT
+                    </div>
+
+
+                    <h2>
+                        What could we change?
+                    </h2>
+
+                </div>
+
+
+                <div class="fix-counter">
+
+                    <span id="fixCount">
+                        0
+                    </span>
+
+                    changes made
+
+                </div>
+
+
+            </div>
+
+
+            <div
+                class="fix-grid"
+                id="fixGrid"
+            >
+
+            </div>
+
+
+        </div>
+
+
+
+<!-- =====================================================
+     FINAL RESULT
+===================================================== -->
+
+        <div
+            class="final-result"
+            id="finalResult"
+        >
+
+
+            <div class="result-icon">
+                ✨
+            </div>
+
+
+            <div>
+
+                <span>
+                    YOUR IMPACT
+                </span>
+
+
+                <h2 id="finalTitle">
+                    Environment improved.
+                </h2>
+
+
+                <p id="finalText">
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+<!-- =====================================================
+     EMERGENCY
+===================================================== -->
+
+        <div class="emergency-section">
+
+
+            <div class="emergency-header">
+
+
+                <span class="result-label">
+                    NEED IMMEDIATE HELP?
+                </span>
+
+
+                <h2>
+                    Emergency services
+                </h2>
+
+
+                <p>
+
+                    If someone is in immediate danger or needs
+                    urgent assistance, contact the appropriate
+                    emergency service.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="emergency-grid">
+
+
+                <a
+                    class="emergency-card"
+                    href="tel:112"
+                >
+
+                    <div class="emergency-icon">
+                        🚨
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            Emergency
+                        </strong>
+
+                        <span>
+                            Call 112
+                        </span>
+
+                    </div>
+
+
+                    <div class="call-arrow">
+                        →
+                    </div>
+
+                </a>
+
+
+
+                <a
+                    class="emergency-card"
+                    href="tel:100"
+                >
+
+                    <div class="emergency-icon">
+                        👮
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            Police
+                        </strong>
+
+                        <span>
+                            Call police
+                        </span>
+
+                    </div>
+
+
+                    <div class="call-arrow">
+                        →
+                    </div>
+
+                </a>
+
+
+
+                <a
+                    class="emergency-card"
+                    href="tel:108"
+                >
+
+                    <div class="emergency-icon">
+                        🚑
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            Ambulance
+                        </strong>
+
+                        <span>
+                            Call ambulance
+                        </span>
+
+                    </div>
+
+
+                    <div class="call-arrow">
+                        →
+                    </div>
+
+                </a>
+
+
+            </div>
+
+
+            <div class="emergency-note">
+
+                ⚠️ In a life-threatening emergency, contact
+                local emergency services immediately.
+                MIRROR does not diagnose medical conditions.
+
+            </div>
+
+
+        </div>
+
+
+
+        <button
+            class="reset-button"
+            onclick="resetSimulation()"
+        >
+
+            ↻ Try another experience
+
+        </button>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     MIRROR VISION
+===================================================== -->
+
+<section
+    class="scanner"
+    id="scan"
+>
+
+
+    <div class="scanner-header">
+
+
+        <span>
+            MIRROR VISION
+        </span>
+
+
+        <h2>
+
+            What if MIRROR could
+            see the real world?
+
+        </h2>
+
+
+        <p>
+
+            Upload a photo of a public environment and
+            MIRROR can be extended with computer vision
+            to identify potential accessibility barriers.
+
+        </p>
+
+
+    </div>
+
+
+
+    <div class="upload-box">
+
+
+        <div class="upload-icon">
+            📷
+        </div>
+
+
+        <h3>
+            Analyze an environment
+        </h3>
+
+
+        <p>
+
+            Upload a photo of a school, street,
+            restaurant or public space.
+
+        </p>
+
+
+        <label class="upload-button">
+
+            Choose image
+
+
+            <input
+                type="file"
+                accept="image/*"
+                onchange="previewImage(event)"
+                hidden
+            >
+
+        </label>
+
+
+        <div
+            class="image-preview"
+            id="imagePreview"
+        >
+
+        </div>
+
+
+    </div>
+
+
+
+    <div
+        class="analysis-box"
+        id="analysisBox"
+    >
+
+
+        <div class="analysis-icon">
+            ✦
+        </div>
+
+
+        <div>
+
+            <strong>
+                AI accessibility analysis
+            </strong>
+
+
+            <p id="analysisText">
+
+                Upload an image to begin.
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     IMPACT
+===================================================== -->
+
+<section class="impact">
+
+
+    <div>
+
+        <span>
+            WHY MIRROR?
+        </span>
+
+
+        <h2>
+
+            The barrier isn't
+            always the person.
+
+        </h2>
+
+    </div>
+
+
+    <p>
+
+        Many accessibility barriers are created by
+        environments rather than individuals. MIRROR
+        helps people experience those environments
+        from perspectives they may never have considered,
+        then turns awareness into action.
+
+    </p>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+
+    <div class="footer-logo">
+
+        ◉ MIRROR
+
+    </div>
+
+
+    <p>
+
+        See differently. Build better.
+
+    </p>
+
+
+    <span>
+
+        Built for humanity.
+
+    </span>
+
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
